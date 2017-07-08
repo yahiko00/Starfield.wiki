@@ -3,4 +3,5 @@
 * Add supernovae.
 * Add gas clouds (particle system + perlin noise).
 * Add Interaction with the cursor.
-* Add Spike effect (4-point stars)
+* Add Spike effect (4-point stars).
+* Heat gradient.
