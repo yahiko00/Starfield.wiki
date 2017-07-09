@@ -5,3 +5,4 @@
 * Add Interaction with the cursor.
 * Add Spike effect (4-point stars).
 * Heat gradient.
+* Web Workers
