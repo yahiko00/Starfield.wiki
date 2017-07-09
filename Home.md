@@ -9,3 +9,4 @@
 * Speed independant from framerate.
 * Import/Export parameters.
 * Add Blur parameter.
+* Vignetting.
