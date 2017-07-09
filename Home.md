@@ -6,3 +6,5 @@
 * Add Spike effect (4-point stars).
 * Heat gradient.
 * Web Workers
+* Speed independant from framerate.
+* Import/Export parameters.
