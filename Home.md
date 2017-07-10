@@ -10,3 +10,5 @@
 * Import/Export parameters.
 * Add Blur parameter.
 * Vignetting.
+* SetInterval for update()
+* Glowing effect around stars
