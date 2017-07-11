@@ -9,3 +9,4 @@
 * Heat gradient.
 * Vignetting.
 * Improve the shape of nebulae
+* Critical modules into WebAssembly
