@@ -1,14 +1,14 @@
 # Roadmap
 
-* Add supernovae.
-* Add gas clouds (particle system + perlin noise).
+* Add audio
 * Add Interaction with the cursor.
-* Add Spike effect (4-point stars).
-* Heat gradient.
-* Web Workers
 * Speed independant from framerate.
-* Import/Export parameters.
-* Add Blur parameter.
-* Vignetting.
 * SetInterval for update()
+* Import/Export parameters.
+* Web Workers
 * Glowing effect around stars
+* Add Spike effect (4-point stars).
+* Add supernovae.
+* Heat gradient.
+* Vignetting.
+* Improve the shape of nebulae
