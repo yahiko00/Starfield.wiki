@@ -1,6 +1,5 @@
 # Roadmap
 
-* Add audio
 * Add Interaction with the cursor.
 * Speed independant from framerate.
 * SetInterval for update()
