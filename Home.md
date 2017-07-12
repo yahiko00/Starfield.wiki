@@ -1,5 +1,6 @@
 # Roadmap
 
+* Improve comet orientation.
 * Add Interaction with the cursor.
 * Import/Export parameters.
 * Web Workers
