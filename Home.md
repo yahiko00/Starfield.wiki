@@ -9,3 +9,5 @@
 * Vignetting.
 * Improve the shape of nebulae
 * Critical modules into WebAssembly
+* Save Screenshot
+* Save Animated GIF
