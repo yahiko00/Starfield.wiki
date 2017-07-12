@@ -1,7 +1,7 @@
 # Roadmap
 
 * Add Interaction with the cursor.
-* Import/Export parameters.
+* Import/Export parameters. (cf. particles.js)
 * Web Workers
 * Add Spike effect (4-point stars).
 * Add supernovae.
