@@ -1,5 +1,6 @@
 # Roadmap
 
+* Loading screen.
 * Critical modules into WebAssembly.
 * Planet generation.
 * Add Interaction with the cursor (zoom in/out).
