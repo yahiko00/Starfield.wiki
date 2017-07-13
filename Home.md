@@ -11,3 +11,4 @@
 * Critical modules into WebAssembly
 * Save Screenshot
 * Save Animated GIF
+* Fullscreen
