@@ -3,7 +3,6 @@
 * Critical modules into WebAssembly.
 * Planet generation.
 * Add Interaction with the cursor (zoom in/out).
-* Import/Export parameters. (cf. particles.js)
 * Web Workers.
 * Add Spike effect (4-point stars).
 * Add supernovae.
@@ -15,4 +14,5 @@
 * Save Animated GIF.
 * Fullscreen.
 * Player bar.
-* Rewrite GUI module (dat.gui) in full TypeScript
+* Rewrite GUI module (dat.gui) in full TypeScript.
+* Import/Export parameters. (cf. particles.js)
