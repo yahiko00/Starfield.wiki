@@ -12,3 +12,4 @@
 * Save Screenshot
 * Save Animated GIF
 * Fullscreen
+* Player bar
