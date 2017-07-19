@@ -17,3 +17,5 @@
 * Player bar.
 * Rewrite GUI module (dat.gui) in full TypeScript.
 * Import/Export parameters. (cf. particles.js)
+* Black holes : Twist filter (http://www.goodboydigital.com/pixijs/examples/15/indexAll.html)
+* Displacement filter for Nebulae
